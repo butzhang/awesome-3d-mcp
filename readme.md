@@ -36,6 +36,7 @@
 
 - [Blender MCP](https://github.com/ahujasid/blender-mcp)
 - [Rhino MCP](https://github.com/jingcheng-chen/rhinomcp)
+- [openSolid](https://github.com/winterlzd/openSolid) - Create and inspect parametric parts in a desktop CAD prototype through its built-in MCP server.
 
 ## 🕹️ Real-Time Engines & Interactivity
 
